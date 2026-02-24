@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+
+    <style>
+        body {
+            background-color: #f2f2f2;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        form {
+            background-color: white;
+            width: 400px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        input[type="checkbox"],
+        input[type="radio"] {
+            margin-right: 5px;
+        }
+
+        input[type="file"] {
+            margin-bottom: 15px;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            background-color: #4caf61;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+    </style>
+    <body>
+
+    <h1>Registration Form</h1>
+
+    <form action="https://www.example.com/php" method="get">
+
+        First Name:
+        <input type="text" name="firstname">
+
+        Last Name:
+        <input type="text" name="lastname">
+
+        Email:
+        <input type="email" name="email">
+
+        Password:
+        <input type="password" name="password">
+
+        Re-Enter Password:
+        <input type="password" name="reenterpassword">
+
+        Subjects:
+        <br>
+        <input type="checkbox" name="English"> English
+        <input type="checkbox" name="Maths"> Maths
+        <input type="checkbox" name="Physics"> Physics
+        <br><br>
+
+        Gender:
+        <br>
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+        <br><br>
+
+        Select Nationality:
+        <select name="Nationality">
+            <option>Select</option>
+            <option>Pakistan</option>
+            <option>India</option>
+            <option>Bangladesh</option>
+        </select>
+
+        Choose File:
+        <input type="file" accept="image/*">
+
+        Feedback:
+        <textarea rows="5"></textarea>
+
+        <input type="submit" value="Submit">
+
+    </form>
+
+</body>
+</html>
+</head>
+</body>
+</html>

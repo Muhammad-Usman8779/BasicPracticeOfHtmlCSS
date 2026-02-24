@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+    <body style="background-color: #f2f2f2; font-family: Arial, Helvetica, sans-serif;">
+
+    <h1 style="text-align: center; color: #333;" >Registration Form</h1>
+
+    <form style=" width: 400px; background-color: white; margin: auto; padding: 20px; border-radius: 10px; box-shadow: 0px 0px 10px rgba(0,0,0,0.2);" action="https://www.example.com/php" method="post">
+
+        First Name:
+        <input style="width: 100%; padding: 8px; margin-top: 5px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px;" type="text" name="firstname">
+
+        Last Name:
+        <input style="width: 100%; padding: 8px; margin-top: 5px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px;" style="margin-bottom: 15px;" type="text" name="lastname">
+
+        Email:
+        <input style="width: 100%; padding: 8px; margin-top: 5px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px;" type="email" name="email">
+
+        Password:
+        <input style="width: 100%; padding: 8px; margin-top: 5px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px;" type="password" name="password">
+
+        Re-Enter-Password:
+        <input style="width: 100%; padding: 8px; margin-top: 5px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px;" type="password" name="reenterpassword">
+
+        Subjects:
+        <br>
+        <input style="margin-top: 15px;" type="checkbox" name="English"> English
+        <input type="checkbox" name="Maths"> Maths
+        <input type="checkbox" name="Physics"> Physics
+        <br><br>
+
+        Gender:
+        <br>
+        <input style="margin-top: 10px;" type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+        <br><br>
+
+        Select Nationality:
+        <select name="Nationality">
+            <option>Select</option>
+            <option>Pakistan</option>
+            <option>India</option>
+            <option>Bangladesh</option>
+        </select>
+        <br>
+
+        Choose File:
+        <input style="margin-top: 15px; margin-bottom: 15px;" type="file" accept="image/*">
+
+        Feedback:
+        <textarea style="width: 100%; padding: 8px; margin-top: 5px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px;" rows="5"></textarea>
+
+        <input style="width: 100%; background-color: #45a049;color: white; margin-right: 5px; cursor: pointer; border-radius: 5px; padding: 10px; border: none; font-size: 16px;" type="submit" value="Submit">
+    </form>
+</body>
+</html>
+</body>
+</html>
